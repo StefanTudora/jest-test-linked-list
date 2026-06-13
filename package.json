@@ -1,0 +1,27 @@
+{
+  "name": "jest-test-linked-list",
+  "version": "1.0.0",
+  "description": "Linked List with Jest Test",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StefanTudora/jest-test-linked-list.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/StefanTudora/jest-test-linked-list/issues"
+  },
+  "homepage": "https://github.com/StefanTudora/jest-test-linked-list#readme",
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "babel-jest": "^30.4.1",
+    "jest": "^30.4.2"
+  }
+}
